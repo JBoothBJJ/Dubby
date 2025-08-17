@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jared x Dubby — 10% OFF with JBBJJ</title>
+<meta name="description" content="Save 10% on Dubby Energy with code JBBJJ. Clean, jitterless energy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b0b; --fg:#f2f2f2; --accent:#ffd400; --muted:#bdbdbd; --card:#151515; --ring:#2a2a2a;
+}
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--fg); font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
+.container {
+  max-width: 680px; margin:0 auto; padding:24px; display:flex; min-height:100dvh; flex-direction:column; justify-content:center; gap:20px;
+}
+.header {
+  display:flex; align-items:center; justify-content:center; flex-direction:column; gap:14px; text-align:center;
+}
+.brand { display:flex; align-items:center; gap:12px; filter: drop-shadow(0 2px 12px rgba(0,0,0,.5)); }
+.brand img.logo { height:54px; width:auto; }
+.face { height:44px; width:44px; border-radius:50%; background:#ffd400; display:grid; place-items:center; font-weight:800; color:#000; }
+.tag { background:var(--card); border:1px solid var(--ring); padding:6px 10px; border-radius:999px; font-size:13px; color:var(--muted); }
+h1 { margin:0; font-size:28px; line-height:1.1; }
+.code { font-weight:800; color:#000; background:var(--accent); padding:8px 12px; border-radius:10px; letter-spacing:.5px; }
+.grid {
+  display:flex; flex-direction:column; gap:14px; width:100%;
+}
+.btn {
+  display:block; text-decoration:none; background:var(--card); border:1px solid var(--ring);
+  color:var(--fg); padding:16px 18px; text-align:center; border-radius:14px; font-weight:700; letter-spacing:.3px;
+  transition: transform .05s ease, background .2s ease, border-color .2s ease;
+}
+.btn:hover { transform: translateY(-1px); border-color:#3a3a3a; }
+.btn:active { transform: translateY(1px); }
+.footer { text-align:center; color:var(--muted); font-size:12px; margin-top:10px; }
+.hero {
+  width:100%; border-radius:18px; overflow:hidden; border:1px solid var(--ring); background:linear-gradient(90deg,#111,#090909);
+  display:flex; gap:16px; align-items:center; padding:16px;
+}
+.hero img { height:90px; width:auto; border-radius:12px; object-fit:cover; background:#111; }
+.hero .copy { display:flex; flex-direction:column; gap:6px; }
+.hero .copy h2 { margin:0; font-size:20px; }
+.hero .copy p { margin:0; color:var(--muted); font-size:14px; }
+.small { font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+  <main class="container">
+    <div class="header">
+      <div class="brand">
+        <img class="logo" src="logo.png" alt="Dubby logo" />
+        <span class="tag">Official Partner</span>
+      </div>
+      <h1>Save <span class="code">10% • JBBJJ</span></h1>
+      <div class="hero">
+        <img src="shaker.jpg" alt="Dubby shaker and samples">
+        <div class="copy">
+          <h2>Jitterless Energy. Full Focus.</h2>
+          <p>10 clean ingredients • No sugar • No fillers • No BS.</p>
+          <span class="small">Discount auto-applies when you tap a product below.</span>
+        </div>
+      </div>
+    </div>
+
+    <nav class="grid">
+      <a class="btn" href="https://www.dubby.gg/discount/JBBJJ?redirect=/products/3-sampler-pack-starter-pack" target="_blank" rel="noopener">Starter Pack (Shaker + Samples)</a>
+<a class="btn" href="https://www.dubby.gg/discount/JBBJJ?redirect=/products/galaxy-grenade-energy-drink" target="_blank" rel="noopener">Galaxy Grenade</a>
+<a class="btn" href="https://www.dubby.gg/discount/JBBJJ?redirect=/products/dragonade-energy-drink" target="_blank" rel="noopener">Dragonade</a>
+<a class="btn" href="https://www.dubby.gg/discount/JBBJJ?redirect=/products/beach-n-peach-energy-drink" target="_blank" rel="noopener">Beach’n Peach</a>
+<a class="btn" href="https://www.dubby.gg/discount/JBBJJ?redirect=/products/dubsludge-energy-drink" target="_blank" rel="noopener">Dubsludge (Apple)</a>
+<a class="btn" href="https://www.dubby.gg/discount/JBBJJ?redirect=/products/pushin-punch-energy-drink" target="_blank" rel="noopener">Pushin’ Punch</a>
+<a class="btn" href="https://www.dubby.gg/discount/JBBJJ?redirect=/collections/all" target="_blank" rel="noopener">Shop All</a>
+    </nav>
+
+    <p class="footer">© 2025 J. Booth • Partnered with DUBBY Energy</p>
+  </main>
+</body>
+</html>
